@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: firstclub
+  datasource:
+    url: jdbc:postgresql://localhost:5432/firstclub
+    username:
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
